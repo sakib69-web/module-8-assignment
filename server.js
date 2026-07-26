@@ -1,12 +1,21 @@
 const express = require("express");
 
 const app = express();
-
+// Home route
 app.get("/", (req, res) => {
     res.json({
         message: "Welcome to Express.js Server"
     });
 });
+
+// About route
+app.get("/about", (req, res) => {
+    res.json({
+        message: "This is About Page"
+    });
+});
+
+
 
 
 const PORT = 5000;
