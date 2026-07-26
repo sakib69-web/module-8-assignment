@@ -29,6 +29,13 @@ app.get("/services", (req, res) => {
     });
 });
 
+// Students route
+app.get("/students", (req, res) => {
+    res.json({
+        message: "Student List"
+    });
+});
+
 const PORT = 5000;
 
 app.listen(PORT, () => {
