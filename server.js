@@ -15,6 +15,13 @@ app.get("/about", (req, res) => {
     });
 });
 
+// Contact route
+app.get("/contact", (req, res) => {
+    res.json({
+        message: "This is Contact Page"
+    });
+});
+
 
 
 
