@@ -22,8 +22,12 @@ app.get("/contact", (req, res) => {
     });
 });
 
-
-
+// Services route
+app.get("/services", (req, res) => {
+    res.json({
+        message: "Our Services"
+    });
+});
 
 const PORT = 5000;
 
